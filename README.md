@@ -1,4 +1,4 @@
-Project
+Website and Mobile Application Development, Project
 
 A simple personal profile web page and form demonstration deployed with GitHub Pages.
 
